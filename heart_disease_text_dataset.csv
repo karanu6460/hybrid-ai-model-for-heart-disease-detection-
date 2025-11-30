@@ -1,0 +1,501 @@
+Symptoms,Heart Disease,Probability
+Chest Pain,Heart Disease,65%
+"Nausea, Irregular Heartbeat",Heart Disease,88%
+"Dizziness, Sweating",Heart Disease,61%
+"High BP, Chest Pain",Heart Disease,56%
+"High Cholesterol, Swollen Ankles",Heart Disease,80%
+"High BP, Dizziness, High Cholesterol",Heart Disease,80%
+"Sweating, Nausea",Heart Disease,76%
+"Sweating, High Cholesterol, Fatigue, High BP",Heart Disease,83%
+Dizziness,Heart Disease,81%
+"High BP, Chest Pain, Shortness of Breath",Heart Disease,94%
+"Fatigue, Sweating, Chest Pain, Dizziness",Heart Disease,82%
+Shortness of Breath,Heart Disease,62%
+Nausea,Heart Disease,72%
+High BP,Heart Disease,64%
+"Dizziness, Chest Pain",Heart Disease,58%
+"Sweating, Shortness of Breath, Dizziness, No Symptoms",No Heart Disease,9%
+"Dizziness, Sweating",Heart Disease,76%
+"Fatigue, Swollen Ankles, Dizziness, Shortness of Breath",Heart Disease,88%
+"Shortness of Breath, Fatigue, Dizziness",Heart Disease,72%
+"Irregular Heartbeat, Chest Pain, Dizziness, High BP",Heart Disease,52%
+"Shortness of Breath, Nausea, Dizziness, High BP",Heart Disease,80%
+"Nausea, No Symptoms, Irregular Heartbeat",No Heart Disease,5%
+Dizziness,Heart Disease,51%
+"High BP, Irregular Heartbeat",Heart Disease,63%
+"High Cholesterol, Swollen Ankles, Fatigue, Dizziness",Heart Disease,66%
+Sweating,Heart Disease,74%
+"Nausea, Chest Pain",Heart Disease,85%
+High BP,Heart Disease,87%
+"Swollen Ankles, Shortness of Breath, High Cholesterol",Heart Disease,94%
+"Nausea, Irregular Heartbeat, Dizziness",Heart Disease,64%
+Dizziness,Heart Disease,63%
+"No Symptoms, Irregular Heartbeat, Dizziness, Shortness of Breath",No Heart Disease,16%
+"Chest Pain, Sweating",Heart Disease,76%
+"Fatigue, High Cholesterol, Dizziness, Chest Pain",Heart Disease,55%
+"No Symptoms, Fatigue, Swollen Ankles, Irregular Heartbeat",No Heart Disease,20%
+"Chest Pain, Nausea, Fatigue, Shortness of Breath",Heart Disease,94%
+"High Cholesterol, High BP",Heart Disease,75%
+"No Symptoms, High Cholesterol, High BP",No Heart Disease,20%
+Sweating,Heart Disease,88%
+"High Cholesterol, Fatigue, Sweating, Shortness of Breath",Heart Disease,65%
+Sweating,Heart Disease,90%
+Nausea,Heart Disease,50%
+"Irregular Heartbeat, Nausea, Dizziness",Heart Disease,61%
+"Dizziness, Nausea",Heart Disease,66%
+"Shortness of Breath, Irregular Heartbeat",Heart Disease,94%
+"Fatigue, Dizziness, Swollen Ankles, Chest Pain",Heart Disease,61%
+"Dizziness, Swollen Ankles",Heart Disease,83%
+"High BP, Chest Pain, Nausea, Swollen Ankles",Heart Disease,95%
+"Nausea, Dizziness, High Cholesterol, Shortness of Breath",Heart Disease,73%
+"Irregular Heartbeat, Sweating",Heart Disease,85%
+"Shortness of Breath, Fatigue, No Symptoms, High Cholesterol",No Heart Disease,18%
+"Chest Pain, Nausea",Heart Disease,75%
+Sweating,Heart Disease,69%
+High Cholesterol,Heart Disease,78%
+"Fatigue, Nausea",Heart Disease,69%
+"Nausea, No Symptoms, High Cholesterol",No Heart Disease,5%
+"Fatigue, Sweating, Dizziness",Heart Disease,65%
+"Fatigue, No Symptoms",No Heart Disease,18%
+"Shortness of Breath, Dizziness",Heart Disease,73%
+Dizziness,Heart Disease,80%
+"Chest Pain, Dizziness",Heart Disease,70%
+"High Cholesterol, No Symptoms, Nausea, High BP",No Heart Disease,5%
+Fatigue,Heart Disease,80%
+"Chest Pain, Irregular Heartbeat",Heart Disease,74%
+"Dizziness, Irregular Heartbeat, Shortness of Breath",Heart Disease,84%
+"High Cholesterol, Sweating, Nausea",Heart Disease,88%
+Nausea,Heart Disease,78%
+"High BP, High Cholesterol, No Symptoms",No Heart Disease,13%
+High Cholesterol,Heart Disease,78%
+"Swollen Ankles, High BP",Heart Disease,61%
+"High BP, Chest Pain, Sweating, Dizziness",Heart Disease,67%
+"High Cholesterol, Swollen Ankles, High BP, Chest Pain",Heart Disease,56%
+No Symptoms,No Heart Disease,6%
+No Symptoms,No Heart Disease,10%
+"Shortness of Breath, No Symptoms, Dizziness",No Heart Disease,19%
+"Swollen Ankles, Chest Pain",Heart Disease,79%
+"Chest Pain, High Cholesterol",Heart Disease,95%
+"Chest Pain, No Symptoms",No Heart Disease,7%
+Chest Pain,Heart Disease,94%
+Sweating,Heart Disease,84%
+"No Symptoms, High BP, Irregular Heartbeat",No Heart Disease,19%
+Sweating,Heart Disease,74%
+High BP,Heart Disease,57%
+"No Symptoms, Irregular Heartbeat, Fatigue, Sweating",No Heart Disease,14%
+Chest Pain,Heart Disease,62%
+"Fatigue, High Cholesterol, Irregular Heartbeat",Heart Disease,62%
+"No Symptoms, Irregular Heartbeat",No Heart Disease,10%
+"Fatigue, Sweating, Dizziness, No Symptoms",No Heart Disease,11%
+"Shortness of Breath, Fatigue",Heart Disease,89%
+"Dizziness, Fatigue, Sweating, Irregular Heartbeat",Heart Disease,71%
+"Chest Pain, Sweating, No Symptoms",No Heart Disease,19%
+Shortness of Breath,Heart Disease,50%
+"Sweating, High Cholesterol, Shortness of Breath, Irregular Heartbeat",Heart Disease,66%
+"High BP, High Cholesterol",Heart Disease,90%
+High Cholesterol,Heart Disease,51%
+Chest Pain,Heart Disease,52%
+"Fatigue, Swollen Ankles, High BP",Heart Disease,86%
+No Symptoms,No Heart Disease,9%
+"Fatigue, Nausea, High BP, High Cholesterol",Heart Disease,65%
+Fatigue,Heart Disease,54%
+"High BP, Sweating",Heart Disease,53%
+"Sweating, High BP",Heart Disease,91%
+"Swollen Ankles, No Symptoms",No Heart Disease,16%
+"Fatigue, High BP",Heart Disease,89%
+"No Symptoms, Fatigue, High Cholesterol",No Heart Disease,9%
+"No Symptoms, Chest Pain",No Heart Disease,16%
+"Sweating, Fatigue",Heart Disease,64%
+"No Symptoms, Fatigue, Nausea, High BP",No Heart Disease,15%
+"High Cholesterol, Fatigue",Heart Disease,63%
+"Chest Pain, No Symptoms",No Heart Disease,5%
+"No Symptoms, Fatigue",No Heart Disease,7%
+"Chest Pain, Swollen Ankles",Heart Disease,51%
+High BP,Heart Disease,50%
+Nausea,Heart Disease,60%
+"High BP, Swollen Ankles, Fatigue, Shortness of Breath",Heart Disease,75%
+"Shortness of Breath, Fatigue",Heart Disease,86%
+"Sweating, Irregular Heartbeat, Shortness of Breath, Dizziness",Heart Disease,63%
+No Symptoms,No Heart Disease,12%
+"High Cholesterol, High BP, Fatigue",Heart Disease,50%
+"No Symptoms, Fatigue, Nausea, Irregular Heartbeat",No Heart Disease,16%
+"Irregular Heartbeat, Chest Pain, Nausea",Heart Disease,62%
+High Cholesterol,Heart Disease,70%
+"Swollen Ankles, Dizziness, Fatigue, Irregular Heartbeat",Heart Disease,90%
+"Dizziness, Swollen Ankles",Heart Disease,51%
+"No Symptoms, Sweating, High BP, Dizziness",No Heart Disease,11%
+Irregular Heartbeat,Heart Disease,51%
+"Shortness of Breath, Fatigue, Nausea",Heart Disease,67%
+"High Cholesterol, Swollen Ankles, Fatigue",Heart Disease,68%
+"High BP, Chest Pain, Irregular Heartbeat, No Symptoms",No Heart Disease,6%
+"Dizziness, Fatigue, High BP",Heart Disease,87%
+"No Symptoms, High Cholesterol, Nausea",No Heart Disease,13%
+Chest Pain,Heart Disease,54%
+"Sweating, Chest Pain, Irregular Heartbeat, Dizziness",Heart Disease,93%
+"High BP, Irregular Heartbeat, Dizziness",Heart Disease,84%
+"Dizziness, Irregular Heartbeat",Heart Disease,76%
+Nausea,Heart Disease,63%
+"High Cholesterol, No Symptoms",No Heart Disease,10%
+Irregular Heartbeat,Heart Disease,70%
+"High BP, Swollen Ankles, Dizziness",Heart Disease,57%
+"Chest Pain, Shortness of Breath",Heart Disease,57%
+"High Cholesterol, No Symptoms",No Heart Disease,19%
+"Sweating, Nausea, No Symptoms",No Heart Disease,15%
+"Shortness of Breath, Irregular Heartbeat, Sweating",Heart Disease,68%
+"Chest Pain, Nausea",Heart Disease,72%
+"Shortness of Breath, Irregular Heartbeat",Heart Disease,84%
+"Sweating, Irregular Heartbeat, High BP, Fatigue",Heart Disease,80%
+"High Cholesterol, Nausea",Heart Disease,83%
+"Fatigue, Chest Pain",Heart Disease,75%
+Irregular Heartbeat,Heart Disease,76%
+"Dizziness, Irregular Heartbeat",Heart Disease,75%
+"Dizziness, Nausea, Shortness of Breath",Heart Disease,93%
+"Dizziness, Sweating, No Symptoms",No Heart Disease,7%
+"Chest Pain, Dizziness, Fatigue",Heart Disease,95%
+"Irregular Heartbeat, Nausea, Dizziness",Heart Disease,62%
+"Dizziness, Chest Pain",Heart Disease,90%
+"Nausea, Dizziness, Irregular Heartbeat, No Symptoms",No Heart Disease,5%
+"High Cholesterol, Irregular Heartbeat",Heart Disease,68%
+"No Symptoms, High Cholesterol, Nausea, Chest Pain",No Heart Disease,20%
+"Dizziness, High Cholesterol, Sweating",Heart Disease,54%
+Fatigue,Heart Disease,81%
+"High BP, No Symptoms, Dizziness",No Heart Disease,14%
+"No Symptoms, High BP, Sweating, Irregular Heartbeat",No Heart Disease,11%
+"Nausea, High BP",Heart Disease,92%
+"High Cholesterol, Shortness of Breath",Heart Disease,86%
+"No Symptoms, High Cholesterol, Irregular Heartbeat, Fatigue",No Heart Disease,5%
+"Chest Pain, Swollen Ankles, Dizziness",Heart Disease,87%
+"Chest Pain, Irregular Heartbeat, Sweating",Heart Disease,91%
+"High Cholesterol, Chest Pain, Irregular Heartbeat",Heart Disease,73%
+"No Symptoms, Fatigue, High Cholesterol",No Heart Disease,8%
+"Sweating, Shortness of Breath, Swollen Ankles",Heart Disease,93%
+"Swollen Ankles, Chest Pain, High Cholesterol",Heart Disease,57%
+"High BP, No Symptoms",No Heart Disease,6%
+"High Cholesterol, Nausea, Sweating, Dizziness",Heart Disease,95%
+High Cholesterol,Heart Disease,73%
+"Irregular Heartbeat, Shortness of Breath, High BP, Fatigue",Heart Disease,68%
+"Shortness of Breath, Dizziness, Irregular Heartbeat, Swollen Ankles",Heart Disease,51%
+"High BP, Chest Pain, Fatigue",Heart Disease,55%
+"No Symptoms, Fatigue, High Cholesterol",No Heart Disease,19%
+"Fatigue, Shortness of Breath, Dizziness, Irregular Heartbeat",Heart Disease,76%
+"Sweating, Chest Pain, Irregular Heartbeat, Fatigue",Heart Disease,70%
+"Chest Pain, Swollen Ankles, Fatigue, Sweating",Heart Disease,64%
+Chest Pain,Heart Disease,63%
+"High BP, No Symptoms, Chest Pain, Dizziness",No Heart Disease,8%
+"High BP, High Cholesterol, Nausea",Heart Disease,71%
+"Sweating, Swollen Ankles, High Cholesterol",Heart Disease,80%
+Sweating,Heart Disease,89%
+"Irregular Heartbeat, Shortness of Breath, Swollen Ankles, Nausea",Heart Disease,85%
+Swollen Ankles,Heart Disease,93%
+"No Symptoms, Shortness of Breath",No Heart Disease,8%
+"Sweating, Swollen Ankles, High Cholesterol",Heart Disease,52%
+"Irregular Heartbeat, Chest Pain",Heart Disease,66%
+Chest Pain,Heart Disease,65%
+"Irregular Heartbeat, No Symptoms, High BP, Chest Pain",No Heart Disease,15%
+"Dizziness, Chest Pain",Heart Disease,55%
+"Fatigue, Sweating, Dizziness",Heart Disease,57%
+"Swollen Ankles, No Symptoms",No Heart Disease,11%
+"Shortness of Breath, Fatigue",Heart Disease,70%
+"Chest Pain, Dizziness",Heart Disease,94%
+"Fatigue, Dizziness, Irregular Heartbeat",Heart Disease,92%
+"Irregular Heartbeat, High BP, Chest Pain, No Symptoms",No Heart Disease,20%
+"Fatigue, Nausea",Heart Disease,57%
+"High BP, Shortness of Breath, Irregular Heartbeat, Chest Pain",Heart Disease,58%
+"Swollen Ankles, No Symptoms",No Heart Disease,13%
+"Dizziness, Sweating, Irregular Heartbeat",Heart Disease,53%
+"Dizziness, Shortness of Breath",Heart Disease,54%
+No Symptoms,No Heart Disease,8%
+"Sweating, No Symptoms, Chest Pain, Shortness of Breath",No Heart Disease,19%
+"Irregular Heartbeat, Fatigue, No Symptoms",No Heart Disease,11%
+"Nausea, Fatigue, Shortness of Breath, Swollen Ankles",Heart Disease,77%
+"High BP, Sweating",Heart Disease,94%
+"No Symptoms, Nausea",No Heart Disease,13%
+"Sweating, Fatigue, Nausea",Heart Disease,62%
+"Irregular Heartbeat, Chest Pain, Nausea",Heart Disease,92%
+"Fatigue, High Cholesterol",Heart Disease,80%
+"Dizziness, Swollen Ankles, Irregular Heartbeat",Heart Disease,54%
+Nausea,Heart Disease,68%
+"Fatigue, High BP",Heart Disease,90%
+"Fatigue, Nausea",Heart Disease,87%
+"Sweating, High Cholesterol",Heart Disease,84%
+"Swollen Ankles, High Cholesterol, High BP, Fatigue",Heart Disease,71%
+High BP,Heart Disease,63%
+"Irregular Heartbeat, Swollen Ankles, Nausea, High Cholesterol",Heart Disease,59%
+"Chest Pain, Nausea, Irregular Heartbeat, High BP",Heart Disease,70%
+"Sweating, No Symptoms, Dizziness",No Heart Disease,7%
+"High BP, Shortness of Breath, Fatigue, Nausea",Heart Disease,86%
+Dizziness,Heart Disease,74%
+"Nausea, Irregular Heartbeat",Heart Disease,70%
+"Irregular Heartbeat, Nausea, High Cholesterol",Heart Disease,66%
+"Irregular Heartbeat, Nausea",Heart Disease,50%
+"Nausea, High BP, High Cholesterol",Heart Disease,88%
+"Fatigue, Shortness of Breath",Heart Disease,75%
+Nausea,Heart Disease,77%
+Dizziness,Heart Disease,87%
+Nausea,Heart Disease,84%
+High BP,Heart Disease,61%
+"High BP, Sweating, Nausea, Dizziness",Heart Disease,66%
+"High Cholesterol, Nausea, Fatigue",Heart Disease,60%
+"Sweating, Fatigue, Nausea, High BP",Heart Disease,95%
+Sweating,Heart Disease,71%
+"Irregular Heartbeat, Chest Pain, Fatigue, Shortness of Breath",Heart Disease,86%
+"Irregular Heartbeat, Chest Pain",Heart Disease,95%
+"No Symptoms, Fatigue, Chest Pain, High BP",No Heart Disease,11%
+"Sweating, Shortness of Breath, No Symptoms",No Heart Disease,11%
+"Fatigue, Sweating, Dizziness, High BP",Heart Disease,90%
+Sweating,Heart Disease,88%
+"Nausea, Fatigue",Heart Disease,50%
+Nausea,Heart Disease,91%
+"Dizziness, High BP, Irregular Heartbeat, Chest Pain",Heart Disease,82%
+"Irregular Heartbeat, Chest Pain, Dizziness, High Cholesterol",Heart Disease,59%
+"Nausea, Sweating",Heart Disease,91%
+Chest Pain,Heart Disease,61%
+"Fatigue, Irregular Heartbeat, Chest Pain, No Symptoms",No Heart Disease,13%
+"Swollen Ankles, Sweating, High Cholesterol, Fatigue",Heart Disease,66%
+High BP,Heart Disease,54%
+No Symptoms,No Heart Disease,12%
+"Sweating, Nausea, Shortness of Breath",Heart Disease,54%
+Swollen Ankles,Heart Disease,91%
+"Swollen Ankles, High BP, No Symptoms, Sweating",No Heart Disease,10%
+"Dizziness, High BP, High Cholesterol, Shortness of Breath",Heart Disease,67%
+"Dizziness, Sweating",Heart Disease,54%
+"Dizziness, Chest Pain, High BP, High Cholesterol",Heart Disease,87%
+"Chest Pain, Shortness of Breath, Swollen Ankles",Heart Disease,82%
+"High BP, No Symptoms, Shortness of Breath, Sweating",No Heart Disease,6%
+"Sweating, Nausea, Shortness of Breath, Irregular Heartbeat",Heart Disease,83%
+"High Cholesterol, Sweating",Heart Disease,87%
+"High Cholesterol, Shortness of Breath, Chest Pain",Heart Disease,71%
+"Fatigue, High BP, Dizziness, Sweating",Heart Disease,70%
+"High Cholesterol, No Symptoms, Shortness of Breath",No Heart Disease,19%
+"Sweating, Shortness of Breath",Heart Disease,58%
+"Shortness of Breath, Dizziness, Fatigue, High Cholesterol",Heart Disease,94%
+"High BP, Sweating",Heart Disease,82%
+"Sweating, Irregular Heartbeat",Heart Disease,54%
+"Dizziness, Sweating, Chest Pain, Swollen Ankles",Heart Disease,64%
+"High BP, Dizziness, Sweating",Heart Disease,50%
+"Nausea, Irregular Heartbeat, Shortness of Breath, High Cholesterol",Heart Disease,67%
+"Fatigue, Chest Pain, High BP",Heart Disease,64%
+"Dizziness, High BP, Swollen Ankles, Shortness of Breath",Heart Disease,63%
+Swollen Ankles,Heart Disease,81%
+"Sweating, No Symptoms, Nausea, Dizziness",No Heart Disease,12%
+"Irregular Heartbeat, No Symptoms",No Heart Disease,17%
+"Sweating, Fatigue, Swollen Ankles",Heart Disease,90%
+High Cholesterol,Heart Disease,77%
+"Dizziness, Shortness of Breath, Fatigue, Irregular Heartbeat",Heart Disease,78%
+High BP,Heart Disease,66%
+Dizziness,Heart Disease,85%
+"High Cholesterol, Irregular Heartbeat",Heart Disease,62%
+"Dizziness, Chest Pain, Sweating",Heart Disease,72%
+"Chest Pain, Fatigue, Nausea, High BP",Heart Disease,72%
+Dizziness,Heart Disease,69%
+"High Cholesterol, Dizziness, High BP",Heart Disease,93%
+"Shortness of Breath, Nausea, High BP, Chest Pain",Heart Disease,95%
+Shortness of Breath,Heart Disease,71%
+"Chest Pain, High BP, Fatigue",Heart Disease,95%
+"High BP, Dizziness, Swollen Ankles",Heart Disease,72%
+No Symptoms,No Heart Disease,6%
+"Chest Pain, Nausea",Heart Disease,82%
+Shortness of Breath,Heart Disease,85%
+"Swollen Ankles, Irregular Heartbeat, Shortness of Breath",Heart Disease,59%
+"Dizziness, Nausea",Heart Disease,79%
+"Chest Pain, Dizziness",Heart Disease,92%
+"No Symptoms, Shortness of Breath, Nausea",No Heart Disease,5%
+"Sweating, Swollen Ankles, Shortness of Breath",Heart Disease,83%
+"Shortness of Breath, No Symptoms, High BP, Nausea",No Heart Disease,8%
+"High BP, Dizziness",Heart Disease,59%
+High BP,Heart Disease,73%
+"Sweating, Shortness of Breath, Nausea, No Symptoms",No Heart Disease,14%
+"Chest Pain, Sweating",Heart Disease,81%
+"Chest Pain, Sweating, Irregular Heartbeat",Heart Disease,57%
+"Shortness of Breath, No Symptoms",No Heart Disease,9%
+Chest Pain,Heart Disease,66%
+High BP,Heart Disease,85%
+Chest Pain,Heart Disease,85%
+"Swollen Ankles, Irregular Heartbeat, High Cholesterol, Nausea",Heart Disease,92%
+"Swollen Ankles, No Symptoms, Nausea",No Heart Disease,12%
+"Swollen Ankles, High Cholesterol, Dizziness",Heart Disease,54%
+"High BP, High Cholesterol, Swollen Ankles, Fatigue",Heart Disease,57%
+Shortness of Breath,Heart Disease,87%
+"No Symptoms, Swollen Ankles, High BP, Shortness of Breath",No Heart Disease,12%
+"Dizziness, High Cholesterol, Shortness of Breath",Heart Disease,79%
+"High Cholesterol, Chest Pain",Heart Disease,60%
+"High BP, Dizziness",Heart Disease,59%
+Dizziness,Heart Disease,53%
+"Swollen Ankles, Nausea, Irregular Heartbeat, Fatigue",Heart Disease,81%
+"Sweating, Nausea, Irregular Heartbeat",Heart Disease,73%
+No Symptoms,No Heart Disease,11%
+"High BP, Nausea, High Cholesterol",Heart Disease,70%
+"No Symptoms, Shortness of Breath",No Heart Disease,12%
+"Dizziness, Chest Pain, Sweating, Irregular Heartbeat",Heart Disease,56%
+"No Symptoms, Chest Pain, Irregular Heartbeat",No Heart Disease,14%
+"No Symptoms, Dizziness, Fatigue, High Cholesterol",No Heart Disease,12%
+Sweating,Heart Disease,66%
+"Fatigue, Chest Pain, No Symptoms, Shortness of Breath",No Heart Disease,7%
+"Shortness of Breath, Dizziness, Chest Pain, Sweating",Heart Disease,58%
+"Irregular Heartbeat, Dizziness",Heart Disease,72%
+"Nausea, No Symptoms, Fatigue, Sweating",No Heart Disease,17%
+"High BP, Swollen Ankles",Heart Disease,75%
+Irregular Heartbeat,Heart Disease,51%
+"Irregular Heartbeat, Fatigue",Heart Disease,53%
+"No Symptoms, Dizziness",No Heart Disease,5%
+"Chest Pain, Sweating",Heart Disease,53%
+"Chest Pain, Fatigue, Shortness of Breath, Sweating",Heart Disease,60%
+Shortness of Breath,Heart Disease,53%
+"No Symptoms, Nausea, Chest Pain, Irregular Heartbeat",No Heart Disease,13%
+Chest Pain,Heart Disease,60%
+"Irregular Heartbeat, Swollen Ankles",Heart Disease,65%
+Swollen Ankles,Heart Disease,77%
+"High BP, Shortness of Breath, Sweating, High Cholesterol",Heart Disease,54%
+"Swollen Ankles, Dizziness, Sweating",Heart Disease,88%
+No Symptoms,No Heart Disease,10%
+"Sweating, High BP, Fatigue",Heart Disease,61%
+Swollen Ankles,Heart Disease,95%
+"Nausea, No Symptoms, Irregular Heartbeat",No Heart Disease,5%
+"Swollen Ankles, Dizziness, No Symptoms",No Heart Disease,18%
+"Irregular Heartbeat, Sweating, Chest Pain",Heart Disease,70%
+"Chest Pain, High BP, High Cholesterol",Heart Disease,64%
+"No Symptoms, Chest Pain",No Heart Disease,5%
+"High Cholesterol, High BP, Irregular Heartbeat, Shortness of Breath",Heart Disease,68%
+"Shortness of Breath, Irregular Heartbeat, Fatigue",Heart Disease,72%
+"Nausea, Fatigue, No Symptoms, High Cholesterol",No Heart Disease,17%
+"Shortness of Breath, High Cholesterol, Swollen Ankles, Sweating",Heart Disease,84%
+"Shortness of Breath, Nausea, Dizziness, Sweating",Heart Disease,72%
+"Swollen Ankles, Sweating, Shortness of Breath, Chest Pain",Heart Disease,60%
+"Dizziness, Nausea, No Symptoms, Sweating",No Heart Disease,7%
+"Nausea, High BP, Dizziness",Heart Disease,91%
+"High Cholesterol, Sweating, Nausea, High BP",Heart Disease,69%
+"Irregular Heartbeat, High Cholesterol, Sweating, Shortness of Breath",Heart Disease,64%
+"Irregular Heartbeat, High BP, Swollen Ankles, Dizziness",Heart Disease,94%
+"Dizziness, Chest Pain, Fatigue",Heart Disease,81%
+"Dizziness, Swollen Ankles",Heart Disease,56%
+"Chest Pain, Sweating, High BP, Shortness of Breath",Heart Disease,74%
+"Sweating, Chest Pain, High BP, Swollen Ankles",Heart Disease,78%
+Dizziness,Heart Disease,59%
+"Irregular Heartbeat, Swollen Ankles",Heart Disease,88%
+"Swollen Ankles, Dizziness, Chest Pain",Heart Disease,83%
+"High BP, Sweating, No Symptoms",No Heart Disease,14%
+"Swollen Ankles, No Symptoms",No Heart Disease,13%
+Swollen Ankles,Heart Disease,86%
+"High BP, Chest Pain",Heart Disease,62%
+"Dizziness, Irregular Heartbeat",Heart Disease,87%
+Shortness of Breath,Heart Disease,93%
+"Chest Pain, High Cholesterol, Fatigue, High BP",Heart Disease,54%
+"Dizziness, Chest Pain",Heart Disease,68%
+"Fatigue, High Cholesterol, High BP, Shortness of Breath",Heart Disease,52%
+"No Symptoms, Nausea",No Heart Disease,8%
+"Shortness of Breath, Sweating, Irregular Heartbeat, Swollen Ankles",Heart Disease,80%
+"No Symptoms, Chest Pain, Sweating",No Heart Disease,14%
+"Nausea, Fatigue, No Symptoms",No Heart Disease,16%
+"Nausea, Fatigue, No Symptoms, Swollen Ankles",No Heart Disease,14%
+Sweating,Heart Disease,64%
+High BP,Heart Disease,88%
+"No Symptoms, High Cholesterol",No Heart Disease,12%
+"No Symptoms, High Cholesterol, Swollen Ankles",No Heart Disease,17%
+Irregular Heartbeat,Heart Disease,75%
+"Swollen Ankles, No Symptoms",No Heart Disease,19%
+"Fatigue, Nausea, Irregular Heartbeat",Heart Disease,93%
+"Fatigue, Sweating, Shortness of Breath",Heart Disease,78%
+"Chest Pain, Swollen Ankles, No Symptoms",No Heart Disease,8%
+"Shortness of Breath, High BP, Swollen Ankles, Nausea",Heart Disease,58%
+"Dizziness, No Symptoms, Fatigue",No Heart Disease,14%
+Dizziness,Heart Disease,50%
+"Swollen Ankles, Sweating",Heart Disease,87%
+"Nausea, Irregular Heartbeat, High Cholesterol",Heart Disease,89%
+"Shortness of Breath, Dizziness, Sweating",Heart Disease,88%
+No Symptoms,No Heart Disease,13%
+No Symptoms,No Heart Disease,9%
+High BP,Heart Disease,88%
+"Irregular Heartbeat, Shortness of Breath",Heart Disease,71%
+"Fatigue, Shortness of Breath, High BP, Nausea",Heart Disease,78%
+"Irregular Heartbeat, High Cholesterol, High BP, Shortness of Breath",Heart Disease,50%
+"Chest Pain, Swollen Ankles, Irregular Heartbeat, Fatigue",Heart Disease,71%
+"High Cholesterol, Fatigue, Nausea",Heart Disease,84%
+High Cholesterol,Heart Disease,80%
+"Chest Pain, Irregular Heartbeat",Heart Disease,71%
+"Shortness of Breath, Sweating, No Symptoms, Irregular Heartbeat",No Heart Disease,12%
+"High BP, Nausea",Heart Disease,72%
+Chest Pain,Heart Disease,86%
+"High Cholesterol, Sweating, Fatigue",Heart Disease,81%
+"Irregular Heartbeat, Shortness of Breath, Dizziness",Heart Disease,81%
+"High Cholesterol, Nausea, Irregular Heartbeat, Swollen Ankles",Heart Disease,80%
+"Dizziness, Fatigue, High Cholesterol",Heart Disease,59%
+"Shortness of Breath, Fatigue, Irregular Heartbeat, Chest Pain",Heart Disease,83%
+"Chest Pain, Nausea, High BP",Heart Disease,89%
+"Nausea, Sweating",Heart Disease,78%
+Swollen Ankles,Heart Disease,64%
+High Cholesterol,Heart Disease,71%
+Dizziness,Heart Disease,87%
+Irregular Heartbeat,Heart Disease,94%
+"Dizziness, Sweating, High Cholesterol, Fatigue",Heart Disease,68%
+"Nausea, High BP, No Symptoms",No Heart Disease,19%
+Fatigue,Heart Disease,77%
+"No Symptoms, Shortness of Breath",No Heart Disease,7%
+High BP,Heart Disease,72%
+"Nausea, Shortness of Breath, High BP, Irregular Heartbeat",Heart Disease,58%
+"Chest Pain, No Symptoms, Shortness of Breath, Fatigue",No Heart Disease,9%
+High BP,Heart Disease,56%
+"High BP, Swollen Ankles, Shortness of Breath, Dizziness",Heart Disease,57%
+High Cholesterol,Heart Disease,83%
+"High BP, Irregular Heartbeat, High Cholesterol",Heart Disease,88%
+"Swollen Ankles, Sweating",Heart Disease,54%
+High BP,Heart Disease,53%
+"Chest Pain, Fatigue, Nausea, Shortness of Breath",Heart Disease,80%
+Chest Pain,Heart Disease,77%
+"High BP, Irregular Heartbeat",Heart Disease,61%
+"Irregular Heartbeat, Chest Pain, Nausea",Heart Disease,50%
+Sweating,Heart Disease,82%
+"Dizziness, Irregular Heartbeat, High Cholesterol, High BP",Heart Disease,72%
+"Swollen Ankles, Dizziness",Heart Disease,78%
+"Sweating, High Cholesterol, Irregular Heartbeat, Dizziness",Heart Disease,74%
+Chest Pain,Heart Disease,65%
+Dizziness,Heart Disease,87%
+"Irregular Heartbeat, Dizziness",Heart Disease,92%
+"Shortness of Breath, High BP, Dizziness, Chest Pain",Heart Disease,81%
+"Irregular Heartbeat, Nausea",Heart Disease,90%
+"Dizziness, Chest Pain, Sweating",Heart Disease,50%
+Irregular Heartbeat,Heart Disease,55%
+Dizziness,Heart Disease,75%
+"Sweating, High Cholesterol",Heart Disease,74%
+Sweating,Heart Disease,77%
+"Nausea, Irregular Heartbeat, Chest Pain, No Symptoms",No Heart Disease,10%
+"No Symptoms, Sweating",No Heart Disease,13%
+High BP,Heart Disease,60%
+"Swollen Ankles, No Symptoms, Sweating",No Heart Disease,18%
+"No Symptoms, Chest Pain",No Heart Disease,6%
+"Sweating, Fatigue",Heart Disease,64%
+"Dizziness, No Symptoms, Irregular Heartbeat, Shortnhess of Breat",No Heart Disease,19%
+"Swollen Ankles, High BP, High Cholesterol, Irregular Heartbeat",Heart Disease,60%
+"Nausea, Chest Pain, Shortness of Breath, Fatigue",Heart Disease,57%
+"Dizziness, High BP, Sweating",Heart Disease,77%
+"Chest Pain, Shortness of Breath, Irregular Heartbeat",Heart Disease,73%
+"High BP, Irregular Heartbeat, High Cholesterol",Heart Disease,87%
+"High Cholesterol, Fatigue, Irregular Heartbeat, Nausea",Heart Disease,74%
+"Sweating, Shortness of Breath, High Cholesterol, High BP",Heart Disease,89%
+"High Cholesterol, Nausea",Heart Disease,50%
+"Dizziness, Nausea, No Symptoms",No Heart Disease,14%
+High BP,Heart Disease,63%
+Fatigue,Heart Disease,77%
+"Swollen Ankles, Irregular Heartbeat, Sweating, High BP",Heart Disease,70%
+Nausea,Heart Disease,91%
+Swollen Ankles,Heart Disease,75%
+"Irregular Heartbeat, No Symptoms, High Cholesterol, Sweating",No Heart Disease,16%
+"Shortness of Breath, High Cholesterol",Heart Disease,59%
+"Dizziness, Sweating, No Symptoms, Chest Pain",No Heart Disease,18%
+"Irregular Heartbeat, Fatigue, Sweating",Heart Disease,68%
+"Nausea, Irregular Heartbeat, Swollen Ankles, Dizziness",Heart Disease,90%
+"Nausea, High Cholesterol, High BP, Swollen Ankles",Heart Disease,62%
+"High Cholesterol, No Symptoms",No Heart Disease,20%
+"Irregular Heartbeat, Shortness of Breath, Dizziness, Fatigue",Heart Disease,81%
+"Shortness of Breath, Chest Pain, Fatigue, No Symptoms",No Heart Disease,5%
+"Shortness of Breath, Swollen Ankles, High Cholesterol, High BP",Heart Disease,57%
+"High BP, Dizziness",Heart Disease,81%
+"Irregular Heartbeat, Dizziness, Swollen Ankles",Heart Disease,53%
+"High BP, Shortness of Breath, Dizziness, Sweating",Heart Disease,89%
+"High Cholesterol, Fatigue, Swollen Ankles, Chest Pain",Heart Disease,66%
+"Swollen Ankles, High BP",Heart Disease,59%
+"Irregular Heartbeat, Swollen Ankles, Sweating, No Symptoms",No Heart Disease,17%
+"High BP, Chest Pain, Irregular Heartbeat, Dizziness",Heart Disease,58%
+High Cholesterol,Heart Disease,85%
+"High BP, Shortness of Breath, No Symptoms",No Heart Disease,15%
+"Nausea, High BP",Heart Disease,83%
+Fatigue,Heart Disease,53%
